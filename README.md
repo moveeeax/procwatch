@@ -30,3 +30,7 @@ procwatch --rule 'rss>2G for 5m' --rule 'fd>80% of limit' --exec /usr/local/bin/
 ## License
 
 MIT
+
+---
+
+Archived on 2026-11-05. The idea moved to [opsbox](https://github.com/moveeeax/opsbox/issues/6).
